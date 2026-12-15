@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+# Secrets: never commit these (v0.12). The example file has no values and stays in the repo.
+.env
+.env.*
+!.env.example
